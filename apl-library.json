@@ -1,0 +1,20 @@
+{
+  "name": "qoptlib",
+  "package": "qoptlib",
+  "version": "1.0.0",
+  "title": "مكتبة qoptlib للغة APL",
+  "description": "مكتبة qoptlib للغة APL. كلمات عربية للغة APL تلف حزمة qoptlib.",
+  "entry": "qoptlib_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "qoptlib"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "qoptlib"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-qoptlib"
+}
